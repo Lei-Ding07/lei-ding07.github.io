@@ -7,7 +7,34 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}  
+{% include base_path %}
+
+For a full and up-to-date publication list, please see **[Google Scholar](https://scholar.google.com/citations?user=D6dipYIAAAAJ&hl=en)**.
+
+## Accepted papers — 2027
+
+- **[Sequential Functional Structured Tucker Compression for Large Language Model Attentions](https://arxiv.org/abs/2610.00717)**. ICLR 2027, accepted.
+
+## Selected publications — 2026
+
+- **[From Table to Cell: Attention for Better Reasoning with TABALIGN](https://arxiv.org/abs/2605.14465)**. NeurIPS 2026.
+
+- **[Orthogonal Updates for the Win: Towards Accelerated Adaptive Minimax Optimization](https://arxiv.org/abs/2611.11387)**. NeurIPS 2026.
+
+- **[PeopleSearchBench: Evaluating AI-Powered People Search Platforms with Criteria-Grounded Verification](https://arxiv.org/abs/2603.27476)**. EMNLP 2026.
+
+- **[FinSAgent: A Financial Specialized Multi-Agent System for SEC Filing Analysis](https://finllm.github.io/workshop/)**. FinLLM Workshop at IJCAI 2026. **Best Paper Award**.
+
+- **[R^2R: A Route-to-Rerank Post-Training Framework for Multi-Domain Decoder-Only Rerankers](https://arxiv.org/abs/2511.19987)**. PAKDD 2026. **Oral presentation**.
+
+- **[Exponential-Wrapped Mechanisms: Differential Privacy on Hadamard Manifolds Made Practical](https://proceedings.iclr.cc/paper_files/paper/2026/hash/1e7d8a1ea09f04de1c338cf08698f467-Abstract-Conference.html)**. ICLR 2026.
+
+- **[VeritasFi: An Adaptable, Multi-Tiered RAG Framework for Multimodal Financial Question Answering](https://arxiv.org/abs/2510.10828)**. ACM The Web Conference (WWW) 2026. **Best Paper Award**, AAAI 2026 Workshop on Agentic AI in Financial Services.
+
+- **[Advancing Multi-Agent RAG Systems with Minimalist Reinforcement Learning](https://arxiv.org/abs/2505.17086)**. AAMAS 2026. **Oral presentation**.
+
+## Earlier publications and other research outputs
+
 * **Ding, L.**, Hu Y., Denier N., Shi E., Zhang J., Hu Q., Hughes K. D., Kong L., and Jiang B., (2024). Probing Social Bias in Labor Market Text Generation by ChatGPT: A Masked Language Model Approach,  Advances in Neural Information Processing Systems, Accepted.
 * Shen, K., **Ding, L.**, Kong, L., & Liu, X. (2024). From physical space to cyberspace: Recessive gender biases in social media mirror the real world. Cities, 152, 105149.
 * Shi, E., **Ding, L.**, Kong, L., & Jiang, B. (2024, June). Debiasing with Sufficient Projection: A General Theoretical Framework for Vector Representations. In Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers) (pp. 5960-5975).

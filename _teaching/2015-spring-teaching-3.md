@@ -1,5 +1,6 @@
 ---
 title: "Assistant Professor"
+excerpt: "STAT 4910/7250 — Natural Language Processing (Fall 2025 and Fall 2026); DATA 2010 — Tools and Techniques for Data Science (Winter 2026)."
 collection: teaching
 type: "Course Instructor"
 permalink: /teaching/university-of-manitoba
