@@ -8,5 +8,10 @@ author_profile: true
 {% include base_path %}
 
 {% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+  {% if post.show_full_content %}
+    <h2 class="archive__item-title"><a href="{{ post.url | prepend: base_path }}">{{ post.title }}</a></h2>
+    {{ post.content | markdownify }}
+  {% else %}
+    {% include archive-single.html %}
+  {% endif %}
 {% endfor %}
